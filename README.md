@@ -58,7 +58,7 @@ eidolons init --preset minimal --hosts claude-code --non-interactive --no-mcp
 eidolons harness install
 ```
 
-> ATLAS, map how authentication works in this repository. Cite entry points and tests. Keep this read-only.
+> Locke, map how authentication works in this repository. Cite entry points and tests. Keep this read-only.
 
 </details>
 
